@@ -14,4 +14,16 @@ Objetivo: desenvolver um robô capaz de detectar obstáculos sem precisar encost
 
 <img width="1200" height="509" alt="transferir" src="https://github.com/user-attachments/assets/5b2d8a2b-ccca-4c30-9406-f6939a977ac2" />
 
+resume isso
+Funcionamento do robô com sensor ultrassônico
+O robô utiliza o sensor ultrassônico HC-SR04 para detectar obstáculos durante seu deslocamento.
+
+Quando é ligado, o Arduino Uno executa a programação e envia um comando para o sensor emitir ondas ultrassônicas. Ao encontrar um objeto, essas ondas retornam ao sensor, que calcula o tempo de retorno do sinal.
+
+Com essa informação, o Arduino calcula a distância do obstáculo e verifica se ele está próximo demais.
+
+Caso identifique um obstáculo dentro do limite programado, o Arduino pode comandar os motores para parar ou mudar de direção, permitindo que o robô desvie e continue seu percurso.
+
+Resumindo: o sensor identifica os obstáculos, o Arduino processa as informações e controla as ações do robô.
+
 
