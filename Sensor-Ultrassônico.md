@@ -1,5 +1,4 @@
 # Montagem do sensor Ultrassônico HC SR04
-<img width="1200" height="509" alt="transferir" src="https://github.com/user-attachments/assets/5b2d8a2b-ccca-4c30-9406-f6939a977ac2" />
 
 Robô com Sensor Ultrassônico
 
@@ -12,3 +11,7 @@ A partir dessa informação, o sistema consegue identificar objetos próximos e 
 O circuito utiliza um Arduino Uno para controlar o sensor, uma protoboard para as conexões e uma bateria de 9 V para alimentação.
 
 Objetivo: desenvolver um robô capaz de detectar obstáculos sem precisar encostar neles, utilizando sensores ultrassônicos e programação em Arduino.
+
+<img width="1200" height="509" alt="transferir" src="https://github.com/user-attachments/assets/5b2d8a2b-ccca-4c30-9406-f6939a977ac2" />
+
+
